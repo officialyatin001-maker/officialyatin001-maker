@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Yatin 👋
 
-<!--
-**officialyatin001-maker/officialyatin001-maker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### B.Tech IT Student | Aspiring Web Developer
 
-Here are some ideas to get you started:
+🎓 First-year Information Technology student at UIET Chandigarh.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Currently learning programming and web development.
+
+### 🚀 Skills & Technologies
+- C Programming
+- HTML
+- CSS
+- JavaScript
+
+### 🎯 Currently Working On
+- Improving my programming skills
+- Learning web development
+- Building my personal portfolio website
+
+### 📫 Connect With Me
+- GitHub: @officialyatin001-maker
+
+---
+⭐ Thanks for visiting my profile!
